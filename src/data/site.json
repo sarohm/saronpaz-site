@@ -447,5 +447,9 @@
       "image": "/images/friends/ayala-moses.webp",
       "url": "http://www.ayala-moses.com/index.asp"
     }
-  ]
+  ],
+  "analytics": {
+    "ga4": "",
+    "clarity": ""
+  }
 }

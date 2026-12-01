@@ -11,6 +11,7 @@ import '@fontsource/hind/600.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Analytics from '../components/Analytics.astro';
 import site from '../data/site.json';
 
 interface Props { title?: string; description?: string; image?: string }
@@ -34,6 +35,7 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     <meta property="og:url" content={canonical} />
     {ogImage && <meta property="og:image" content={ogImage} />}
     <meta name="twitter:card" content="summary_large_image" />
+    <Analytics />
   </head>
   <body>
     <Header />
