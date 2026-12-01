@@ -25,7 +25,16 @@ I worked with the network on its international branches between 2021 and 2023: s
 
 At the Skill G Innovation Center, later the Innov8 Hub, a big, colourful makerspace with impact labs for electronics, wood and metal, 3D printing, biology and agriculture, I mentored inventors, researchers and lecturers over a few trips.
 
-The format was a bootcamp. First came i-FAIR, where 28 fellows went from a drawing to a working prototype and then pitched it to investors. Then came TETFAIR, a prototype development bootcamp for teams from Nigerian universities and polytechnics, funded by TETFund. Each team arrived with a research idea that had lived on paper for years and left with a first prototype: a plantain flour line, a vacuum-assisted food dryer, a solar-powered sprayer, a textile printing bed, a cathodic protection monitor, a vertical soilless farm, a brake pad made from local materials.
+The format was a bootcamp. First came i-FAIR, where 28 fellows went from a drawing to a working prototype and then pitched it to investors. Then came TETFAIR, a prototype development bootcamp for teams from Nigerian universities and polytechnics, funded by TETFund. Each team arrived with a research idea that had lived on paper for years and left with a first prototype.
+
+The ideas came from real local problems, and they clustered into a few areas of development:
+
+- **Food and agriculture:** a plantain flour processing line, a vacuum-assisted food dryer to cut post-harvest losses, a solar-powered crop sprayer, a vertical soilless farm, and an enclosure for a cattle monitoring device that tracks herds in the field.
+- **Energy and circular economy:** solar power for machines that work off the grid, and second-life battery storage built from e-waste.
+- **Infrastructure and industry:** a cathodic protection monitor that watches pipelines and steel structures for corrosion, and a textile printing bed for small local producers.
+- **Local materials:** a brake pad made from locally sourced materials instead of imported parts.
+
+Some fellows went on to build companies around their prototypes, among them Soilless Farm Lab (hydroponic and greenhouse farming), Quadloop Africa (second-life batteries from e-waste), Eco Circular Solution and Thinkbike.
 
 My part was the making itself: "know your assets", sketching, cutting, soldering, testing and failing fast, at the bench next to the teams, while the mentors around me covered business, branding and venture creation. The videos below include the interview Innov8 Hub filmed with me during the TETFAIR bootcamp.
 
