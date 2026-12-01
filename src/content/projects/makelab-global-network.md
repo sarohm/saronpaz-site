@@ -1,21 +1,47 @@
 ---
 title: "MakeLab Global Network"
-subtitle: "MakeLab Abuja: prototype bootcamps at the Innov8 Hub, Nigeria"
+subtitle: "Community makerspaces from Israel to Abuja and Accra"
 section: "expeditions"
 order: 3
 category: "Events"
 tags: ["Tech X", "Social X", "Space X"]
-client: "Skill G Innovation Center / Innov8 Hub, Abuja"
+client: "MakeLab Network, Israeli Ministry of Foreign Affairs"
 year: "2021–2023"
 thumb: "/images/makelab-global-network/thumb.webp"
 header: "/images/makelab-global-network/header.webp"
 videos: ["MSNGu_X8VTs", "qS_gvUjcqgQ", "f6AjKjoeKCI", "SfzntPMjmIE", "hZGcFZOW5io"]
 gallery: ["/images/makelab-global-network/001.webp", "/images/makelab-global-network/002.webp", "/images/makelab-global-network/003.webp", "/images/makelab-global-network/004.webp", "/images/makelab-global-network/005.webp", "/images/makelab-global-network/006.webp", "/images/makelab-global-network/008.webp", "/images/makelab-global-network/007.webp", "/images/makelab-global-network/009.webp", "/images/makelab-global-network/011.webp", "/images/makelab-global-network/010.webp", "/images/makelab-global-network/012.webp"]
 ---
-A few trips to Abuja, Nigeria, between 2021 and 2023, to help turn ideas into things you can hold. Together with the MakeLab team from Israel, I mentored inventors, researchers and lecturers at the Skill G Innovation Center, later the Innov8 Hub: a big, colourful makerspace with impact labs for electronics, wood and metal, 3D printing, biology and agriculture.
+MakeLab is an Israeli community makerspace concept, founded by Avi Ostfeld: open labs where anyone can walk in and use laser cutters, 3D printers, electronics benches and wood and metal tools, for free, with workshops, courses and community events around them. Starting from MakeLab Yehud-Monosson, the idea grew into a network, and with the Israeli Ministry of Foreign Affairs it travelled to West Africa, together with i-FAIR, an open accelerator for inventors and early-stage hardware ventures.
 
-The format was a bootcamp. First came i-FAIR, the Innovation Fellowship for Aspiring Inventors and Researchers, where 28 fellows went from a drawing to a working prototype and then pitched it to investors. Then came TETFAIR, a prototype development bootcamp for teams from Nigerian universities and polytechnics, funded by TETFund. Each team arrived with a research idea that had lived on paper for years and left with a first prototype: a plantain flour line, a vacuum-assisted food dryer, a solar-powered sprayer, a textile printing bed, a cathodic protection monitor, a vertical soilless farm, a brake pad made from local materials.
+I worked with the network on its international branches between 2021 and 2023: setting up spaces, designing how they look and work, and mentoring the people who make things in them.
 
-My part was the making itself: "know your assets", sketching, cutting, soldering, testing and failing fast, at the bench next to the teams, while the mentors around me covered business, branding and venture creation. MakeLab Abuja is part of the MakeLab global network: the same hands-on way of turning ideas into prototypes, carried from Israel into new places and new communities.
+### MakeLab Abuja, Nigeria
 
-In the first video: the interview Innov8 Hub filmed with me during the TETFAIR bootcamp.
+<div class="side">
+<img src="/images/makelab-global-network/004.webp" alt="Mentoring at MakeLab Abuja" />
+<img src="/images/makelab-global-network/009.webp" alt="A soilless vertical farm prototype" />
+</div>
+
+At the Skill G Innovation Center, later the Innov8 Hub, a big, colourful makerspace with impact labs for electronics, wood and metal, 3D printing, biology and agriculture, I mentored inventors, researchers and lecturers over a few trips.
+
+The format was a bootcamp. First came i-FAIR, where 28 fellows went from a drawing to a working prototype and then pitched it to investors. Then came TETFAIR, a prototype development bootcamp for teams from Nigerian universities and polytechnics, funded by TETFund. Each team arrived with a research idea that had lived on paper for years and left with a first prototype: a plantain flour line, a vacuum-assisted food dryer, a solar-powered sprayer, a textile printing bed, a cathodic protection monitor, a vertical soilless farm, a brake pad made from local materials.
+
+My part was the making itself: "know your assets", sketching, cutting, soldering, testing and failing fast, at the bench next to the teams, while the mentors around me covered business, branding and venture creation. The videos below include the interview Innov8 Hub filmed with me during the TETFAIR bootcamp.
+
+### MakeLab Accra, Ghana
+
+<div class="side">
+<img src="/images/makelab-global-network/accra-sign.webp" alt="MakeLab ACity Accra" />
+<img src="/images/makelab-global-network/accra-campus.webp" alt="Academic City University College, Accra" />
+</div>
+
+The second African MakeLab, set up in 2022 with the Israeli Embassy in Ghana at Academic City University College in Accra. The plan was to start with the space itself, run it with workshops and small community events, and then open an i-FAIR program there, alongside a proposed hardware venture accelerator with MEST and Google for Startups, since Ghana had no hardware accelerator at the time.
+
+We turned an empty hall on campus into a lab: a "dirty room" for the laser, CNC and resin printing, a carpentry and power-tools workshop, an electronics corner with soldering stations, a classroom, and the main hall for lectures and events. The walls became part of the experience, wrapped in bold MakeLab graphics, and the sign went up outside. In 2023 a student team from WPI added an interactive installation, a pinball machine with sound-reactive lights, and taught a workshop around it.
+
+From an empty hall to a place you want to walk into: the hall before and after the wall graphics, and the plan of the lab.
+
+![The hall before and after, with the wall graphics](/images/makelab-global-network/accra-walls.webp)
+
+![The MakeLab Accra floor plan](/images/makelab-global-network/accra-hall.webp)
