@@ -81,7 +81,7 @@
     },
     {
       "id": "introspection",
-      "title": "Introspection"
+      "title": "Extrospection"
     }
   ],
   "talented": [
@@ -261,7 +261,7 @@
       ]
     },
     {
-      "title": "Introspection",
+      "title": "Extrospection",
       "items": [
         "kids-ai-era",
         "two-works-one-thought"
