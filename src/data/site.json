@@ -453,5 +453,5 @@
     "clarity": "zmflrhqmju"
   },
   "effects": true,
-  "particleHero": true
+  "particleHero": false
 }
