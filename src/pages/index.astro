@@ -6,6 +6,7 @@ import ProjectGrid from '../components/ProjectGrid.astro';
 import Logos from '../components/Logos.astro';
 import People from '../components/People.astro';
 import site from '../data/site.json';
+import ParticleHero from '../components/ParticleHero.astro';
 
 const projects = (await getCollection('projects', (p) => !p.data.hidden)).sort((a, b) => a.data.order - b.data.order);
 const services = (await getCollection('pages', (p) => p.data.kind === 'service')).sort((a, b) => a.data.order - b.data.order);
@@ -30,6 +31,7 @@ const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
     </div>
     <h1 class="hero-title"><span>Saron</span><span>Paz</span></h1>
   </section>
+  {(site as any).effects && (site as any).particleHero && <ParticleHero />}
   {/* The titles float near the name and fade out one by one while scrolling; all are gone when the projects start. */}
   <p class="floaters">
     {site.heroTitles.map((l: string, i: number) => <span class="floater" data-i={i}><span class="drift">{l}</span></span>)}

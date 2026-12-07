@@ -1,0 +1,190 @@
+---
+// Particle portrait for the two hero frames on the homepage.
+// On load each portrait assembles itself from scattered dots. On mouse devices, hovering a frame turns the
+// current photo back into dots that scatter away from the cursor, and when the frame crossfades to the next
+// photo the dots fly over to form it. Leaving the frame lets the dots settle and the real photo returns.
+// Switch: "particleHero": false in site.json (or "effects": false to turn off all effects); ?nofx skips it too.
+---
+<script is:inline>
+  // Hide the hero photos until the dots start, so they don't flash in first. Safety: show them after 3s regardless.
+  if (document.documentElement.classList.contains('fx')) {
+    document.documentElement.classList.add('px-pending');
+    setTimeout(function () { document.documentElement.classList.remove('px-pending'); }, 3000);
+  }
+</script>
+<script>
+  type P = {
+    x: Float32Array; y: Float32Array; vx: Float32Array; vy: Float32Array;
+    tx: Float32Array; ty: Float32Array; col: Uint32Array; delay: Float32Array;
+  };
+
+  const root = document.documentElement;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  function run(frame: HTMLElement) {
+    const canvas = document.createElement('canvas');
+    canvas.className = 'px-canvas';
+    canvas.setAttribute('aria-hidden', 'true');
+    frame.appendChild(canvas);
+    const ctx = canvas.getContext('2d')!;
+
+    const dpr = Math.min(2, devicePixelRatio || 1);
+    let W = 0, H = 0, cols = 0, rows = 0, n = 0, gap = 4, dot = 3;
+    let p: P;
+    let img: ImageBitmap | HTMLImageElement | null = null;
+    let current: HTMLImageElement | null = null;
+    let buf: ImageData, px: Uint32Array;
+    let mouse = { x: -1e4, y: -1e4, in: false };
+    let running = false, active = false, introT0 = 0, intro = false;
+
+    const sampler = document.createElement('canvas');
+    const sctx = sampler.getContext('2d', { willReadFrequently: true })!;
+
+    function size() {
+      const r = frame.getBoundingClientRect();
+      W = Math.round(r.width * dpr); H = Math.round(r.height * dpr);
+      canvas.width = W; canvas.height = H;
+      gap = Math.max(3, Math.round(r.width / 95)) * dpr;
+      dot = Math.max(2, Math.round(gap * 0.72));
+      cols = Math.floor(W / gap); rows = Math.floor(H / gap); n = cols * rows;
+      p = {
+        x: new Float32Array(n), y: new Float32Array(n), vx: new Float32Array(n), vy: new Float32Array(n),
+        tx: new Float32Array(n), ty: new Float32Array(n), col: new Uint32Array(n), delay: new Float32Array(n),
+      };
+      buf = ctx.createImageData(W, H);
+      px = new Uint32Array(buf.data.buffer);
+    }
+
+    // Draw the photo the way the page shows it (object-fit: cover), then read one colour per grid cell.
+    function sample(el: HTMLImageElement, shuffle: boolean) {
+      sampler.width = cols; sampler.height = rows;
+      const iw = el.naturalWidth, ih = el.naturalHeight;
+      const s = Math.max(cols / iw, rows / ih);
+      const dw = iw * s, dh = ih * s;
+      sctx.clearRect(0, 0, cols, rows);
+      sctx.drawImage(el, (cols - dw) / 2, (rows - dh) / 2, dw, dh);
+      const d = sctx.getImageData(0, 0, cols, rows).data;
+      // Each particle gets a cell; shuffling makes the dots travel across the frame to form the new photo.
+      const order = new Uint32Array(n);
+      for (let i = 0; i < n; i++) order[i] = i;
+      if (shuffle) for (let i = n - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; const t = order[i]; order[i] = order[j]; order[j] = t; }
+      for (let i = 0; i < n; i++) {
+        const c = order[i];
+        const cx = c % cols, cy = (c / cols) | 0;
+        p.tx[i] = cx * gap + gap / 2; p.ty[i] = cy * gap + gap / 2;
+        const k = c * 4;
+        p.col[i] = (255 << 24) | (d[k + 2] << 16) | (d[k + 1] << 8) | d[k];
+      }
+    }
+
+    function scatter() {
+      for (let i = 0; i < n; i++) {
+        const a = Math.random() * Math.PI * 2, r = (0.35 + Math.random() * 0.8) * W;
+        p.x[i] = W / 2 + Math.cos(a) * r; p.y[i] = H / 2 + Math.sin(a) * r;
+        p.vx[i] = 0; p.vy[i] = 0;
+        p.delay[i] = Math.random() * 700;
+      }
+    }
+
+    function draw() {
+      px.fill(0);
+      for (let i = 0; i < n; i++) {
+        const x0 = p.x[i] | 0, y0 = p.y[i] | 0;
+        if (x0 < 0 || y0 < 0 || x0 + dot > W || y0 + dot > H) continue;
+        const c = p.col[i];
+        for (let yy = 0; yy < dot; yy++) {
+          let o = (y0 + yy) * W + x0;
+          for (let xx = 0; xx < dot; xx++) px[o++] = c;
+        }
+      }
+      ctx.putImageData(buf, 0, 0);
+    }
+
+    function step(now: number) {
+      const t = now - introT0;
+      const R = 70 * dpr, R2 = R * R;
+      let moving = 0;
+      for (let i = 0; i < n; i++) {
+        if (intro && t < p.delay[i]) { moving++; continue; }
+        let ax = (p.tx[i] - p.x[i]) * (intro ? 0.03 : 0.06);
+        let ay = (p.ty[i] - p.y[i]) * (intro ? 0.03 : 0.06);
+        if (mouse.in) {
+          const dx = p.x[i] - mouse.x, dy = p.y[i] - mouse.y, d2 = dx * dx + dy * dy;
+          if (d2 < R2 && d2 > 0.01) { const d = Math.sqrt(d2), f = (1 - d / R) * 9 * dpr; ax += (dx / d) * f; ay += (dy / d) * f; }
+        }
+        p.vx[i] = (p.vx[i] + ax) * 0.8; p.vy[i] = (p.vy[i] + ay) * 0.8;
+        p.x[i] += p.vx[i]; p.y[i] += p.vy[i];
+        if (Math.abs(p.tx[i] - p.x[i]) + Math.abs(p.ty[i] - p.y[i]) > 0.8 * dpr || Math.abs(p.vx[i]) > 0.05) moving++;
+      }
+      draw();
+      // During hover, follow the frame's crossfade: the dots re-form the next photo.
+      if (active && mouse.in) {
+        const on = frame.querySelector<HTMLImageElement>('img.on');
+        if (on && on !== current && on.complete && on.naturalWidth) { current = on; sample(on, true); }
+      }
+      if (moving > n * 0.004 || mouse.in) requestAnimationFrame(step);
+      else finish();
+    }
+
+    function start() {
+      if (running) return;
+      running = true; active = true;
+      frame.classList.add('px-on');
+      requestAnimationFrame(step);
+    }
+
+    function finish() {
+      running = false; intro = false;
+      if (mouse.in) return;
+      active = false;
+      frame.classList.add('px-out');
+      frame.classList.remove('px-on');
+      setTimeout(() => frame.classList.remove('px-out'), 800);
+    }
+
+    async function begin() {
+      current = frame.querySelector<HTMLImageElement>('img.on');
+      if (!current) return;
+      try { await current.decode(); } catch { root.classList.remove('px-pending'); return; }
+      size();
+      sample(current, false);
+      scatter();
+      intro = true; introT0 = performance.now();
+      start();
+      root.classList.remove('px-pending');
+    }
+
+    if (fine) {
+      frame.addEventListener('mouseenter', async () => {
+        mouse.in = true;
+        if (intro) return;
+        const on = frame.querySelector<HTMLImageElement>('img.on');
+        if (!on || !on.complete || !on.naturalWidth) return;
+        if (!p || canvas.width !== Math.round(frame.getBoundingClientRect().width * dpr)) size();
+        if (!running) {
+          current = on; sample(on, false);
+          for (let i = 0; i < n; i++) { p.x[i] = p.tx[i]; p.y[i] = p.ty[i]; p.vx[i] = 0; p.vy[i] = 0; }
+        }
+        start();
+      });
+      frame.addEventListener('mousemove', (e) => {
+        const r = frame.getBoundingClientRect();
+        mouse.x = (e.clientX - r.left) * dpr; mouse.y = (e.clientY - r.top) * dpr;
+      });
+      frame.addEventListener('mouseleave', () => { mouse.in = false; mouse.x = mouse.y = -1e4; });
+    }
+    addEventListener('resize', () => { if (!running) { p = undefined as unknown as P; } });
+
+    begin();
+  }
+
+  if (root.classList.contains('fx')) document.querySelectorAll<HTMLElement>('.hero [data-rotate]').forEach(run);
+</script>
+
+<style is:global>
+  .px-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .4s ease .2s; }
+  html.px-pending .hero .frame img { opacity: 0 !important; }
+  .frame.px-out img { transition: opacity .2s ease !important; }
+  .frame.px-on .px-canvas { opacity: 1; transition: none; }
+  .frame.px-on img { opacity: 0 !important; transition: opacity .15s ease; }
+</style>
