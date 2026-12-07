@@ -451,5 +451,6 @@
   "analytics": {
     "ga4": "G-WE34KV36GL",
     "clarity": "zmflrhqmju"
-  }
+  },
+  "effects": true
 }

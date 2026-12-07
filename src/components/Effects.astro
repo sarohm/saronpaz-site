@@ -1,0 +1,86 @@
+---
+// Optional motion effects. Turned on by "effects": true in site.json; set it to false to go back
+// to the plain site (nothing here loads then). Visiting any page with ?nofx also shows it without effects.
+// - Scroll reveal: section titles, intros and project cards rise in once as they enter the screen.
+// - Tilt card: project images tilt slightly toward the mouse (mouse devices only).
+// - Magnetic button: the menu and back-to-top buttons lean toward the mouse.
+// - Back to top: appears only after scrolling down.
+// Respects prefers-reduced-motion; mouse effects are off on touch screens.
+---
+<script is:inline>
+  (function () {
+    if (/[?&]nofx\b/.test(location.search)) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.documentElement.classList.add('fx');
+  })();
+</script>
+
+<script>
+  const root = document.documentElement;
+  if (root.classList.contains('fx')) {
+    // Scroll reveal
+    const targets = document.querySelectorAll<HTMLElement>(
+      '.projects .giant, .projects .intro, .projects .filters, .card, .logos-section, .people-section, .about'
+    );
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target as HTMLElement;
+        el.classList.add('fx-in');
+        io.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    targets.forEach((el) => {
+      // Small stagger for cards that enter together.
+      if (el.classList.contains('card')) el.style.setProperty('--fx-delay', `${(Math.random() * 0.18).toFixed(2)}s`);
+      el.classList.add('fx-reveal');
+      io.observe(el);
+    });
+    // Cards shown again by a tag filter should never stay invisible.
+    document.querySelectorAll('[data-filter]').forEach((b) =>
+      b.addEventListener('click', () => document.querySelectorAll('.card').forEach((c) => c.classList.add('fx-in')))
+    );
+
+    // Back to top only after scrolling
+    const toTop = document.querySelector<HTMLElement>('.to-top');
+    if (toTop) {
+      const onScroll = () => toTop.classList.toggle('fx-hidden', scrollY < innerHeight * 0.8);
+      onScroll();
+      addEventListener('scroll', onScroll, { passive: true });
+    }
+
+    // Mouse-only effects
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll<HTMLElement>('.card').forEach((card) => {
+        const img = card.querySelector('img');
+        if (!img) return;
+        card.addEventListener('mousemove', (e) => {
+          const r = img.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          img.style.transform = `perspective(700px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) scale(1.02)`;
+        });
+        card.addEventListener('mouseleave', () => { img.style.transform = ''; });
+      });
+
+      document.querySelectorAll<HTMLElement>('.burger, .to-top').forEach((btn) => {
+        const pull = 0.3;
+        btn.addEventListener('mousemove', (e) => {
+          const r = btn.getBoundingClientRect();
+          const dx = e.clientX - (r.left + r.width / 2);
+          const dy = e.clientY - (r.top + r.height / 2);
+          btn.style.transform = `translate(${dx * pull}px, ${dy * pull}px)`;
+        });
+        btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+      });
+    }
+  }
+</script>
+
+<style is:global>
+  html.fx .fx-reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); transition-delay: var(--fx-delay, 0s); }
+  html.fx .fx-reveal.fx-in { opacity: 1; transform: none; }
+  html.fx .card img { transition: opacity .25s, transform .35s cubic-bezier(.2,.7,.2,1); will-change: transform; }
+  html.fx .burger, html.fx .to-top { transition: transform .25s cubic-bezier(.2,.7,.2,1), opacity .3s, background .3s, box-shadow .3s; }
+  html.fx .to-top.fx-hidden { opacity: 0; pointer-events: none; }
+</style>
