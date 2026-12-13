@@ -64,3 +64,20 @@ Today, in 2026, we stand before intelligent entities capable of reflecting on th
 Many of these questions are issues I'm exploring these days, in action research, installations and also in workshops for building and designing entities. If this interests any of you, or sparks a wish to share or collaborate, then gladly.
 
 [Read the original post in Hebrew](https://www.facebook.com/saron.paz/posts/pfbid02NkVLPU3CWTEk7X5TfN6jqum9Bvh8dcvTBZ2R1ABqdKNbzcA9WK3wziHLM7WzeUntl)
+
+### #4 SolidSilhouette and a Rubin vase
+
+<div class="side">
+<a href="/portfolio/solidsilhouette/"><img src="/images/solidsilhouette/thumb.webp" alt="SolidSilhouette" /></a>
+<img src="/images/two-works/rubin-vase.webp" alt="A 3D-printable Rubin vase made from two profile photos" />
+</div>
+
+Someone (Zvika) once said (well, more than once) that what people love to see most is themselves. And that proved itself in a joint work of ours that went through quite a few incarnations. [SolidSilhouette](/portfolio/solidsilhouette/) does two things I love. One, it makes a smooth and fascinating passage from the physical to the digital and back to the physical (maybe I'll expand on passages like these in another post). And mainly, it offers a mirror (a recurring motif) that lets us see ourselves and recognize ourselves, but differently.
+
+The project lets people have their picture taken and turns their profile into a silhouette that can later be produced as a three-dimensional object (laser-cut cardboard, a vinyl-cut sticker and more). Making it happen took us long nights of work: building a dedicated app that detects a silhouette and converts it into a laser-cutting file, and many attempts to fine-tune the camera setup, get a convincing result and streamline the process. Happily, we got to show the work in different settings: at the Musrara Mix festival, at the Tel Aviv Museum of Art, and even at the Habima Theatre as part of Strauss's Valentine's Day campaign, an event where people kissed in front of the camera and received a silhouette of their love (so to speak).
+
+Recently I had the wild idea of building a three-dimensional version of the work by connecting it to an optical illusion called the [Rubin vase](https://en.wikipedia.org/wiki/Rubin_vase). After a few rounds with Claude Code I already had an artifact in hand that takes you, in minutes, from random profile photos to a model ready for 3D printing (and then to 3D-printed objects, of course).
+
+Years passed between the two works (and since Narcissus sank into his deep stare), and still we love to look at ourselves. Technology has always been an opportunity to examine our humanity, the beginning of questions about creation, morality, relationships, society, history and utopia. Now these questions are at our doorstep every day, in every conversation with AI and in every trigger that moves us, or makes it behave in a predictable or an unpredictable way. Soon it will be able to look us in the eyes (physically), and perhaps have the awareness to ask questions on its own initiative. In the meantime we have time to take stock of ourselves and of the future that is watching us and, for now, mostly listening.
+
+[Read the original post in Hebrew](https://www.facebook.com/saron.paz/posts/pfbid04msSMkv7RomWjBxgUQzJjfX7gmyNnwwqnxP85Mz2EyEDuA8BtTgJ9ZnTaiVfPGa9l)
