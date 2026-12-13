@@ -82,6 +82,11 @@
     {
       "id": "introspection",
       "title": "Extrospection"
+    },
+    {
+      "id": "explorations",
+      "title": "Explorations",
+      "intro": "Ideas, prototypes and research directions waiting for the right partner, site or open call. Some already have working software or tools; others are still open questions."
     }
   ],
   "talented": [
@@ -265,6 +270,24 @@
       "items": [
         "kids-ai-era",
         "two-works-one-thought"
+      ]
+    },
+    {
+      "title": "Explorations",
+      "items": [
+        "livestream",
+        "oneof",
+        "flashlight",
+        "huffpuff",
+        "subtext",
+        "timeframe",
+        "timeframe2",
+        "oneliner",
+        "face2face",
+        "inkind",
+        "crossover",
+        "touchdown",
+        "research-seeds"
       ]
     },
     {
