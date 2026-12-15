@@ -33,6 +33,16 @@ TimeFrame is a public digital clock built from six vertical video screens, one f
 
 A working prototype: the synced clock, the upload and admin pages, the QR poster and remote uploads all work. Next is running it on six physical screens with one institution. [See the live demo](https://sarohm.github.io/timeframe-live/).
 
+### Tryouts
+
+The demo clock running on stock clips: ten hours, an hour, ten minutes, a minute, ten seconds and a second, each digit a video of exactly that length.
+
+![The TimeFrame demo clock with six videos](/images/timeframe/clock.webp)
+
+The poster that invites people to give the clock a moment of their time, with the QR code to the upload page, in Hebrew and Arabic.
+
+![The TimeFrame poster in Hebrew and Arabic](/images/timeframe/poster.webp)
+
 ### Where it could go
 
 Lobbies, stations, museums, day-long events, anniversaries and long-term community archives.

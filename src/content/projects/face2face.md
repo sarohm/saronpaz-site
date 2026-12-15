@@ -34,6 +34,24 @@ Face2Face turns the Rubin vase illusion into a physical object. Two people are p
 
 A working tool, built with Claude Code: background removal with Apple Vision, facial-feature detection, STL export and eight form variants. Next are a guided capture station and three reliable products. It grew out of [SolidSilhouette](/portfolio/solidsilhouette/); the story is in [Two Works, One Thought #4](/portfolio/two-works-one-thought/).
 
+### Tryouts
+
+The editor: two profiles with their landmark lines, the shared silhouette, and the 3D vessel turning live. It runs in the browser; the photos never leave the device. Shown here with its built-in example faces.
+
+![The Face2Face editor in the browser](/images/face2face/tool.webp)
+
+Eight form variants from the same pair of profiles: softer or stronger faces, slimmer, more forehead, more beard, aligned chins, shorter and wider.
+
+![Eight vessel variants from one pair of profiles](/images/face2face/variants.webp)
+
+As the vessel turns, one profile morphs into the other.
+
+![The vessel's outline from 0° to 180°](/images/face2face/turn.webp)
+
+Printable results: a candlestick, a vase and a lampshade.
+
+![3D renders of a candlestick, a vase and a lampshade](/images/face2face/renders.webp)
+
 ### Where it could go
 
 Weddings and anniversaries, parents and children, intergenerational and cross-community workshops, conferences and gifts.
