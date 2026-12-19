@@ -13,6 +13,7 @@ export const person = {
   sameAs: [
     'https://www.linkedin.com/in/saron-paz-1246b012/',
     'https://www.facebook.com/saron.paz',
+    'https://www.instagram.com/hillel_and_saron/',
   ],
   worksFor: { '@type': 'Organization', name: 'ForReal', url: 'https://forreal.team/' },
 };
