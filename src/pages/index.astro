@@ -42,7 +42,7 @@ const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
   <section class="about">
     <div class="wrap">
       <h2 class="about-title">{site.about.title}</h2>
-      <p class="about-line">{site.about.ticker.replace(/,\s*$/, '')}</p>
+      <p class="about-line">{site.about.ticker}</p>
     </div>
     {/* The questions I think with, each with the thinker who got me asking it. Pauses on hover. */}
     <div class="ticker" aria-label="Questions I think with">
@@ -193,7 +193,7 @@ const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
 
   .about { background: var(--soft); padding: 110px 0 100px; text-align: center; }
   .about-title { font-family: var(--sans); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; font-size: 29px; margin: 0 0 22px; }
-  .about-line { font-family: var(--serif); font-weight: 700; font-size: 17px; letter-spacing: .2em; margin: 0 auto 40px; max-width: 900px; }
+  .about-line { font-family: var(--serif); font-weight: 700; font-size: 18px; letter-spacing: .08em; line-height: 1.7; margin: 0 auto 40px; max-width: 820px; }
   /* Ticker: a wide band of questions, each followed by the thinker behind it. */
   .ticker { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 26px 0; }
   .ticker-track { display: flex; width: max-content; list-style: none; margin: 0; padding: 0; animation: tick 140s linear infinite; }
