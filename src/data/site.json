@@ -86,6 +86,10 @@
     {
       "id": "explorations",
       "title": "Explorations"
+    },
+    {
+      "id": "extensions",
+      "title": "Extensions"
     }
   ],
   "talented": [
@@ -286,6 +290,15 @@
         "crossover",
         "touchdown",
         "research-seeds"
+      ]
+    },
+    {
+      "title": "Extensions",
+      "items": [
+        "creativeengagers",
+        "retreatech",
+        "showstoppers",
+        "forreal"
       ]
     },
     {
