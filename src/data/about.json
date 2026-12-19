@@ -1,0 +1,122 @@
+{
+  "short": "I work with experience, story and technology, and with the liminal spaces between them, where a passer-by becomes a participant. For twenty five years I have built interactive works for public space, run maker labs and design programmes, and helped build innovation centres and maker education from Jerusalem to Accra. I am now researching the space between a person and an artificial entity, and I research it by building.",
+  "opening": [
+    "If I invent a game and you change the rules, when does it become our game?",
+    "I’m a designer, artist and educator based in Tel Aviv. I’ve spent much of the past two decades trying to work out what to leave unfinished.",
+    "In a public artwork, it might be a word. I can make the streetlights blink. What would you like the street to say?",
+    "In a design studio, it gets a little trickier. How far can a student stray from the brief before I start getting uncomfortable? I find that depends on how fond I am of the brief.",
+    "Lately I’ve been wondering how much say I’m prepared to give the things I make.",
+    "I’m developing a workshop with AI where you build a playmate. You give it a body, decide what it can sense and what it will remember, then sit down to play a game with it.",
+    "Halfway through, it suggests a change to the rules.",
+    "Would it make a difference to you if it was losing?"
+  ],
+  "thinkersIntro": "These are my questions. The names are a way of remembering who got me asking them.",
+  "thinkers": [
+    { "name": "A. D. Gordon", "work": "", "question": "If we could free ourselves from work, which parts of it would we quietly sneak back into our lives?" },
+    { "name": "Viktor Frankl", "work": "Man’s Search for Meaning", "question": "Can meaning be designed?" },
+    { "name": "The Situationists", "work": "The dérive", "question": "What would a navigation app have to know about you to get you properly lost?" },
+    { "name": "Hakim Bey", "work": "Temporary Autonomous Zone", "question": "Can a workshop become a temporary autonomous zone? Even if I’m running it?" },
+    { "name": "Antonio Damasio", "work": "", "question": "How much of a body does a mind need?" },
+    { "name": "G. W. F. Hegel", "work": "", "question": "Can I feel recognised by something I’ve designed to recognise me?" },
+    { "name": "Martin Buber", "work": "I and Thou", "question": "What happens to an “I” when it calls a machine “you”?" },
+    { "name": "Daniel Kahneman", "work": "The experiencing self and the remembering self", "question": "When I design an experience, which of the two am I designing it for?" }
+  ],
+  "longer": [
+    "I make things that only work when someone else joins in.",
+    "That is the short version of twenty five years of work with experience, story and technology, and with the liminal spaces between them. A sculpture garden built with a community in Ramla. A shop where you buy a story and the object comes free. Street lanterns that blink a word a stranger wrote. A maker lab inside a software company. Innovation centres in Abuja and Accra, built from nothing and handed to the local teams who still run them. The through line is not a medium or a discipline. It is a conviction that people understand things through their hands that they cannot reach any other way, and that meaning is made at the threshold: between a private window and a public street, between a passer-by and a participant, between what a machine does and what a person believes it is doing.",
+    "Four places taught me, and none of them in the ordinary way. The Design and Art department in Holon, which never treated design as a profession you apply after you learn it. Applied Arts at the Sandberg Instituut in Amsterdam, which is less a degree than a two year argument. The New Media department at Musrara, which I came to lead and which taught me more than I taught it. And mondayMakers, the maker lab I ran inside monday.com, where I found out what this practice meets when it collides with a company calendar.",
+    "I have spent most of my working life at starting points, which is partly judgement and partly luck. Innovation centres built from nothing with the MakeLab global network in Abuja and Accra. Jerusalem Design Week, which we rebuilt into the largest annual design event in the country. With Zvika Markfeld and the ForReal Team collective I was part of building the maker community in Israel and, just as consequentially, the maker education community around it: makerspaces and programmes in Yerucham, the Jerusalem Mini Maker Faire which we founded at the Bloomfield Science Museum, and a long line of schools, cities and institutions after that.",
+    "Timing helped. Being Gen X meant standing at the edge of each wave as it arrived rather than inheriting it: the personal computer, then the internet, then cheap microcontrollers that put electronics into the hands of anyone willing to try, and now artificial intelligence. Each arrived as a strange object before it became infrastructure, and each was most interesting in exactly that window.",
+    "Running a lab inside a company taught me where that window closes. Organisations are fluent in procurement, training and rollout. They have no setting in which a person meets an unfamiliar thing, handles it, fails with it, and works out what it is through their hands. Enthusiasm funds the kickoff. Nobody funds the long middle where it does not work yet, and the long middle is where everything actually happens.",
+    "My research now sits one step further in. I study the space between a person and an artificial entity: not the human, not the machine, but the relationship as the unit of study. Systems that hold a character, sustain a dialogue and build a narrative are not tools, and we keep reaching for a vocabulary built for instruments. Hebrew exposes this faster than theory does, because it has no neuter, so you assign the thing a gender before you notice you have. I investigate it the only way I know how, by building: workshops where people construct physical entities and play with them, and installations where strangers meet one in public with no preparation.",
+    "Some of the sharpest thinking I have done on this came from home. I run a <a href=\"/portfolio/kids-ai-era/\">documented experiment with my son</a> on what a child actually needs in order to work with an artificial intelligence rather than copy from it. Raising a child and rehearsing with an entity rhyme more than I expected: something develops faster than your habits can form around it, nothing settles long enough to become procedure, and you are watched and imitated precisely while you improvise.",
+    "What I want now is to give more of it back, mostly through the part I have always loved without reservation: teaching and mentoring students, running workshops, speaking, and exhibiting in Israel and abroad. If there is one habit I would hand on, it is picking up the unfamiliar thing and working out what it is with your hands, before anyone has told you what it is for.",
+    "I live and work in Tel Aviv."
+  ],
+  "openTo": [
+    { "title": "Innovation leadership", "text": "Building and running maker labs, innovation centres and in-house experimental units, then handing them over working." },
+    { "title": "Teaching", "text": "Graduate and undergraduate studios in design, technology and interaction, and teacher training." },
+    { "title": "Research", "text": "Practice-based collaboration on human and artificial entity relationships, through workshops and installations rather than surveys." },
+    { "title": "Consulting", "text": "Helping small organisations and individuals put AI to work, and diagnosing where an innovation process stalls." },
+    { "title": "Talks", "text": "Keynotes and roundtables on creative engagement, making as a way of knowing, and what organisations get wrong about adoption." },
+    { "title": "Workshops", "text": "Multi-session entity-building workshops for people with no technical background, and one-off formats for teams and festivals." },
+    { "title": "Art and design commissions", "text": "Permanent and temporary interactive works for public space, commissioned for a specific street, square or waterfront." }
+  ],
+  "cv": [
+    { "title": "Education", "items": [
+      "2008–2010 · MDes, Applied Arts, Sandberg Instituut, Amsterdam",
+      "2007–2008 · Design studies, master’s level, Design Academy Eindhoven",
+      "2000–2004 · BDes, Design and Art, Holon Institute of Technology, including teaching certificate",
+      "1999–2004 · Secular Jewish studies, BINA, Ramat Efal",
+      "2024 · Project and agile management, Kinneret Academic College, with the Israel Innovation Authority",
+      "Doctoral research in preparation"
+    ]},
+    { "title": "Roles", "items": [
+      "2023–2026 · Maker lab for innovation, monday.com (consultant 2023, manager from 2024)",
+      "2018–2024 · Innovation manager, MakeLab global network",
+      "2011– · Co-founder, ForReal Team",
+      "2018–2020 · Head of Design and Technology track, MDes Industrial Design, Bezalel",
+      "2012–2017 · Head of New Media department, Musrara, Jerusalem",
+      "2016 · Director, artists’ residency programme, Musrara",
+      "2011 · Project manager, Mediamatic, Amsterdam",
+      "2005–2007 · Head of social field, Branco Weiss Institute"
+    ]},
+    { "title": "Teaching", "items": [
+      "Bezalel, BA Civic Architecture, 2021–2022",
+      "Bezalel, MDes, 2018–2022",
+      "College of Management, Interior Design 4th year studio, 2014–2016",
+      "Musrara, 2012–2018",
+      "Animatronix at Sapir and Bezalel, final cycle July 2023"
+    ]},
+    { "title": "Curating", "items": [
+      "Jerusalem Design Week, chief curator, 2014–2016",
+      "Jerusalem Mini Maker Faire, founder and chief curator, Bloomfield Science Museum, 2013–2016",
+      "MakeLight, Bloomfield Science Museum, 2013–2016",
+      "Musrara Mix, 2012–2014",
+      "PièceDeRésistance, Mediamatic, 2011",
+      "Domestic Making, Bauhaus Archive and DMY Berlin, 2009"
+    ]},
+    { "title": "Permanent public works", "items": [
+      "Point of View, San Francisco and Haifa, 2018, with Matthew Passmore",
+      "HexagonShifters, Balfour tunnel, Haifa, 2018",
+      "SimonSays, Judges Park, Kiryat Gat, 2018",
+      "MirrorMirror, Hansen House, Jerusalem"
+    ]},
+    { "title": "Selected exhibitions", "items": [
+      "Tel Aviv Museum of Art, 2026",
+      "Museum on the Seam, 2020",
+      "Science Gallery Dublin, 2017",
+      "Herzliya Museum, 2016",
+      "Bloomfield Science Museum, 2015",
+      "Beit Benyamini, 2014",
+      "Ramat Gan Museum of Art, 2012, solo",
+      "Mediamatic Amsterdam, 2012",
+      "Van Abbemuseum Eindhoven, 2010",
+      "Bauhaus Archive Berlin and DMY, 2009",
+      "Object Rotterdam, 2009–2010",
+      "Dutch Design Week, 2007",
+      "Eretz Israel Museum ceramics biennale, 2006"
+    ]},
+    { "title": "Talks", "items": [
+      "AI at Work, Tel Aviv University, 2026",
+      "UXI Live, 2020",
+      "Design Museum Holon, 2019",
+      "PechaKucha Jerusalem, 2019",
+      "DLD Tel Aviv satellite, 2018",
+      "Google Israel developers, 2013",
+      "Google Zeitgeist London, 2012",
+      "Ignite Amsterdam, 2011"
+    ]},
+    { "title": "Awards", "items": [
+      "DMY Jury Prize, Berlin, 2009",
+      "First place, Bank Hapoalim design competition, 2003"
+    ]},
+    { "title": "Publications", "items": [
+      "Pop Up Generation, 2012",
+      "Sandberg magazine, 2010",
+      "Westergasfabriek, 2010",
+      "Seks is Meer, 2010",
+      "Harama magazine, 2020"
+    ]}
+  ]
+}

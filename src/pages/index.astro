@@ -8,6 +8,7 @@ import People from '../components/People.astro';
 import site from '../data/site.json';
 import { homeSchema } from '../lib/schema';
 import ParticleHero from '../components/ParticleHero.astro';
+import about from '../data/about.json';
 
 const projects = (await getCollection('projects', (p) => !p.data.hidden)).sort((a, b) => a.data.order - b.data.order);
 const services = (await getCollection('pages', (p) => p.data.kind === 'service')).sort((a, b) => a.data.order - b.data.order);
@@ -41,12 +42,19 @@ const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
   <section class="about">
     <div class="wrap">
       <h2 class="about-title">{site.about.title}</h2>
-      <div class="ticker" aria-label={site.about.ticker}>
-        <div class="ticker-track" aria-hidden="true">
-          <span>{site.about.ticker}</span><span>{site.about.ticker}</span>
-        </div>
-      </div>
-      <p class="about-text">{site.about.text}</p>
+      <p class="about-line">{site.about.ticker.replace(/,\s*$/, '')}</p>
+    </div>
+    {/* The questions I think with, each with the thinker who got me asking it. Pauses on hover. */}
+    <div class="ticker" aria-label="Questions I think with">
+      <ul class="ticker-track" role="list">
+        {[0, 1].map((k) => about.thinkers.map((t) => (
+          <li aria-hidden={k === 1 ? 'true' : undefined}><span class="tq">{t.question}</span><span class="tw">{t.name}</span></li>
+        )))}
+      </ul>
+    </div>
+    <div class="wrap">
+      <p class="about-text">{about.short}</p>
+      <a class="about-more eyebrow" href={u('/about/')}>More about me ›</a>
     </div>
   </section>
 
@@ -185,12 +193,19 @@ const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
 
   .about { background: var(--soft); padding: 110px 0 100px; text-align: center; }
   .about-title { font-family: var(--sans); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; font-size: 29px; margin: 0 0 22px; }
-  .ticker { max-width: 940px; margin: 0 auto; border: 1px solid #ececec; background: #fff; overflow: hidden; padding: 14px 0; box-shadow: inset 0 2px 1px rgba(0,0,0,.024); }
-  .ticker-track { display: flex; width: max-content; animation: tick 38s linear infinite; }
-  .ticker-track span { font-family: var(--serif); font-weight: 700; font-size: 15px; letter-spacing: .38em; padding-right: 6em; white-space: nowrap; }
+  .about-line { font-family: var(--serif); font-weight: 700; font-size: 17px; letter-spacing: .2em; margin: 0 auto 40px; max-width: 900px; }
+  /* Ticker: a wide band of questions, each followed by the thinker behind it. */
+  .ticker { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 26px 0; }
+  .ticker-track { display: flex; width: max-content; list-style: none; margin: 0; padding: 0; animation: tick 140s linear infinite; }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  .ticker-track li { display: flex; align-items: baseline; gap: 14px; white-space: nowrap; padding-right: 72px; }
+  .ticker-track li::after { content: '◦'; color: #bbb; margin-left: 58px; }
+  .tq { font-family: var(--serif); font-weight: 700; font-style: italic; font-size: clamp(22px, 2.3vw, 30px); color: var(--ink); }
+  .tw { font-family: var(--sans); font-weight: 600; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
   @keyframes tick { to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
-  .about-text { font-family: var(--serif); font-size: 20px; color: var(--muted); margin: 34px auto 0; max-width: 640px; }
+  .about-text { font-family: var(--serif); font-size: 20px; color: var(--muted); margin: 44px auto 0; max-width: 760px; }
+  .about-more { display: inline-block; margin-top: 22px; color: var(--ink); border-bottom: 1px solid #ccc; padding-bottom: 3px; }
 
   .services { display: grid; grid-template-columns: 1fr 1.6fr; gap: 54px; align-items: center; padding-top: 110px; padding-bottom: 20px; }
   .services-title { font-family: var(--serif); font-weight: 900; font-size: 72px; text-align: right; margin: 0; }

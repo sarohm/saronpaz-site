@@ -5,13 +5,13 @@ const c = site.contact;
 <footer class="site-footer">
   <div class="wrap grid">
     <div>
-      <h2>Talk to us</h2>
+      <h2>Talk to me</h2>
       <hr />
       <p>{site.talkToUs}</p>
     </div>
     <div class="contact">
       <p><a class="mail" href={`mailto:${c.email}`}>{c.email}</a></p>
-      <a class="btn" href={`mailto:${c.email}?subject=${encodeURIComponent('Hello from saronpaz.com')}`}>Write to us</a>
+      <a class="btn" href={`mailto:${c.email}?subject=${encodeURIComponent('Hello from saronpaz.com')}`}>Write to me</a>
       {site.social?.length > 0 && (
         <ul class="social" role="list">
           {site.social.map((s: { label: string; url: string }) => <li><a href={s.url} target="_blank" rel="noopener me">{s.label}</a></li>)}
