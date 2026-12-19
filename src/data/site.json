@@ -68,6 +68,10 @@
   ],
   "sections": [
     {
+      "id": "extensions",
+      "title": "Extensions"
+    },
+    {
       "id": "experiences",
       "title": "Experiences"
     },
@@ -86,10 +90,6 @@
     {
       "id": "explorations",
       "title": "Explorations"
-    },
-    {
-      "id": "extensions",
-      "title": "Extensions"
     }
   ],
   "talented": [
