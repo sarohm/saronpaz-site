@@ -1,6 +1,9 @@
 // Structured data (schema.org JSON-LD) that tells search engines who Saron Paz is and what each project is.
 // Invisible on the page.
+import site from '../data/site.json';
 const SITE = 'https://saronpaz.com';
+// The floating titles on the home page, e.g. ChangeAgent -> Change Agent.
+const titles = site.heroTitles.map((t: string) => t.replace(/([a-z])([A-Z])/g, '$1 $2'));
 export const personId = `${SITE}/#person`;
 
 export const person = {
@@ -15,7 +18,9 @@ export const person = {
     'https://www.facebook.com/saron.paz',
     'https://www.instagram.com/hillel_and_saron/',
   ],
-  worksFor: { '@type': 'Organization', name: 'ForReal', url: 'https://forreal.team/' },
+  jobTitle: titles,
+  // ForReal is a collective Saron is part of, not an employer.
+  memberOf: { '@type': 'Organization', name: 'ForReal', url: 'https://forreal.team/' },
 };
 
 export const homeSchema = {
