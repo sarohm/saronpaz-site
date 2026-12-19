@@ -338,59 +338,212 @@
     "Touristic X"
   ],
   "partners": [
-    "/images/partners/01.webp",
-    "/images/partners/02.webp",
-    "/images/partners/03.webp",
-    "/images/partners/04.webp",
-    "/images/partners/05.webp",
-    "/images/partners/06.webp",
-    "/images/partners/07.webp",
-    "/images/partners/08.webp",
-    "/images/partners/09.webp",
-    "/images/partners/10.webp",
-    "/images/partners/11.webp"
+    {
+      "src": "/images/partners/01.webp",
+      "name": "ForReal"
+    },
+    {
+      "src": "/images/partners/02.webp",
+      "name": "Bloomfield Science Museum Jerusalem"
+    },
+    {
+      "src": "/images/partners/03.webp",
+      "name": "Musrara"
+    },
+    {
+      "src": "/images/partners/04.webp",
+      "name": "Makeree"
+    },
+    {
+      "src": "/images/partners/05.webp",
+      "name": ""
+    },
+    {
+      "src": "/images/partners/06.webp",
+      "name": "Sandberg Instituut Amsterdam"
+    },
+    {
+      "src": "/images/partners/07.webp",
+      "name": "Think Visual"
+    },
+    {
+      "src": "/images/partners/08.webp",
+      "name": "No New Enemies"
+    },
+    {
+      "src": "/images/partners/09.webp",
+      "name": "Mediamatic"
+    },
+    {
+      "src": "/images/partners/10.webp",
+      "name": "ProtoDynamics"
+    },
+    {
+      "src": "/images/partners/11.webp",
+      "name": "OBA Exhibition Design"
+    }
   ],
   "clients": [
-    "/images/clients/01.webp",
-    "/images/clients/02.webp",
-    "/images/clients/03.webp",
-    "/images/clients/04.webp",
-    "/images/clients/05.webp",
-    "/images/clients/06.webp",
-    "/images/clients/07.webp",
-    "/images/clients/08.webp",
-    "/images/clients/09.webp",
-    "/images/clients/10.webp",
-    "/images/clients/11.webp",
-    "/images/clients/12.webp",
-    "/images/clients/13.webp",
-    "/images/clients/14.webp",
-    "/images/clients/15.webp",
-    "/images/clients/16.webp",
-    "/images/clients/17.webp",
-    "/images/clients/18.webp",
-    "/images/clients/19.webp",
-    "/images/clients/20.webp",
-    "/images/clients/21.webp",
-    "/images/clients/22.webp",
-    "/images/clients/23.webp",
-    "/images/clients/24.webp",
-    "/images/clients/25.webp",
-    "/images/clients/26.webp",
-    "/images/clients/27.webp",
-    "/images/clients/28.webp",
-    "/images/clients/29.webp",
-    "/images/clients/30.webp",
-    "/images/clients/31.webp",
-    "/images/clients/32.webp",
-    "/images/clients/33.webp",
-    "/images/clients/34.webp",
-    "/images/clients/35.webp",
-    "/images/clients/36.webp",
-    "/images/clients/37.webp",
-    "/images/clients/38.webp",
-    "/images/clients/39.webp",
-    "/images/clients/40.webp"
+    {
+      "src": "/images/clients/01.webp",
+      "name": "Bezalel Academy of Arts and Design"
+    },
+    {
+      "src": "/images/clients/02.webp",
+      "name": "Ariel Municipal Company"
+    },
+    {
+      "src": "/images/clients/03.webp",
+      "name": "BrainIt"
+    },
+    {
+      "src": "/images/clients/04.webp",
+      "name": "Fishman Group"
+    },
+    {
+      "src": "/images/clients/05.webp",
+      "name": "Fresh Paint Contemporary Art Fair"
+    },
+    {
+      "src": "/images/clients/06.webp",
+      "name": "Geek Picnic"
+    },
+    {
+      "src": "/images/clients/07.webp",
+      "name": "Google"
+    },
+    {
+      "src": "/images/clients/08.webp",
+      "name": "Hansen House"
+    },
+    {
+      "src": "/images/clients/09.webp",
+      "name": ""
+    },
+    {
+      "src": "/images/clients/10.webp",
+      "name": "Israel Brain Technologies"
+    },
+    {
+      "src": "/images/clients/11.webp",
+      "name": "Strauss"
+    },
+    {
+      "src": "/images/clients/12.webp",
+      "name": "Imperva"
+    },
+    {
+      "src": "/images/clients/13.webp",
+      "name": "Jivy Group"
+    },
+    {
+      "src": "/images/clients/14.webp",
+      "name": "Klarna"
+    },
+    {
+      "src": "/images/clients/15.webp",
+      "name": "Hemda Science Center"
+    },
+    {
+      "src": "/images/clients/16.webp",
+      "name": "The Jerusalem Development Authority"
+    },
+    {
+      "src": "/images/clients/17.webp",
+      "name": "MadaTech, Israel National Museum of Science, Technology and Space"
+    },
+    {
+      "src": "/images/clients/18.webp",
+      "name": "The College of Management Academic Studies"
+    },
+    {
+      "src": "/images/clients/19.webp",
+      "name": "MindCET"
+    },
+    {
+      "src": "/images/clients/20.webp",
+      "name": "Philips"
+    },
+    {
+      "src": "/images/clients/21.webp",
+      "name": "Science Gallery"
+    },
+    {
+      "src": "/images/clients/22.webp",
+      "name": "Siemens"
+    },
+    {
+      "src": "/images/clients/23.webp",
+      "name": "Stanley"
+    },
+    {
+      "src": "/images/clients/24.webp",
+      "name": "Tel Aviv-Yafo Municipality"
+    },
+    {
+      "src": "/images/clients/25.webp",
+      "name": "Tsofen"
+    },
+    {
+      "src": "/images/clients/26.webp",
+      "name": "Vaultive"
+    },
+    {
+      "src": "/images/clients/27.webp",
+      "name": "HIT Holon Institute of Technology"
+    },
+    {
+      "src": "/images/clients/28.webp",
+      "name": "Bauhaus-Archiv Museum für Gestaltung"
+    },
+    {
+      "src": "/images/clients/29.webp",
+      "name": "Design Academy Eindhoven"
+    },
+    {
+      "src": "/images/clients/30.webp",
+      "name": "Dutch Design Week"
+    },
+    {
+      "src": "/images/clients/31.webp",
+      "name": "Tolhuistuin"
+    },
+    {
+      "src": "/images/clients/32.webp",
+      "name": "Object Rotterdam"
+    },
+    {
+      "src": "/images/clients/33.webp",
+      "name": "Van Abbemuseum"
+    },
+    {
+      "src": "/images/clients/34.webp",
+      "name": ""
+    },
+    {
+      "src": "/images/clients/35.webp",
+      "name": "DMY Berlin"
+    },
+    {
+      "src": "/images/clients/36.webp",
+      "name": "Intel"
+    },
+    {
+      "src": "/images/clients/37.webp",
+      "name": "Microsoft"
+    },
+    {
+      "src": "/images/clients/38.webp",
+      "name": "Makeree"
+    },
+    {
+      "src": "/images/clients/39.webp",
+      "name": "Elbit Systems"
+    },
+    {
+      "src": "/images/clients/40.webp",
+      "name": "monday.com"
+    }
   ],
   "friends": [
     {

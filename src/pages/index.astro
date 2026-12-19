@@ -6,6 +6,7 @@ import ProjectGrid from '../components/ProjectGrid.astro';
 import Logos from '../components/Logos.astro';
 import People from '../components/People.astro';
 import site from '../data/site.json';
+import { homeSchema } from '../lib/schema';
 import ParticleHero from '../components/ParticleHero.astro';
 
 const projects = (await getCollection('projects', (p) => !p.data.hidden)).sort((a, b) => a.data.order - b.data.order);
@@ -18,7 +19,7 @@ const excerpt = (s: string, n = 140) => {
 const heroA = site.hero.filter((_: string, i: number) => i % 2 === 0);
 const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
 ---
-<Base>
+<Base schema={homeSchema}>
   <section class="hero wrap">
     <div class="frames">
       {[heroA, heroB].map((set, k) => (

@@ -4,6 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Videos from '../../components/Videos.astro';
 import Gallery from '../../components/Gallery.astro';
+import { workSchema } from '../../lib/schema';
 
 export async function getStaticPaths() {
   const all = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
@@ -29,7 +30,7 @@ const details = [
 ].filter(([, v]) => v);
 const firstPara = (project.body ?? '').split('\n\n').find((x) => x.length > 60) ?? '';
 ---
-<Base title={d.title} description={firstPara.slice(0, 160)} image={d.header || d.thumb}>
+<Base title={d.title} description={firstPara.slice(0, 160)} image={d.header || d.thumb} schema={workSchema({ title: d.title, description: firstPara.slice(0, 300), url: new URL(`/portfolio/${project.id}/`, Astro.site).href, image: (d.header || d.thumb) ? new URL(d.header || d.thumb, Astro.site).href : undefined, year: d.year })}>
   {d.header && <div class="banner" style={`background-image:url('${u(d.header)}');background-position:${d.headerPosition}`} role="img" aria-label=""></div>}
 
   <article class="wrap project">
