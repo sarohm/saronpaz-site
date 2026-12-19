@@ -1,5 +1,5 @@
 ---
-title: "Showstoppers"
+title: "ShowStopper"
 subtitle: "Interactive attractions for events and public venues"
 section: "extensions"
 order: 3
@@ -19,4 +19,4 @@ The line-up includes the AI sketching robots, LightPong, LineArcade and [SolidSi
 
 **[Visit showstoppers.fun ↗](https://showstoppers.fun/)**
 
-[![Showstoppers, the site's home page](/images/showstoppers/site.webp)](https://showstoppers.fun/)
+[![ShowStopper, the site's home page](/images/showstoppers/site.webp)](https://showstoppers.fun/)
