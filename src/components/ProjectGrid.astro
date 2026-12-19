@@ -18,7 +18,7 @@ const slugify = (t: string) => t.toLowerCase().replace(/\W+/g, '-');
       {tags.map((t) => <li><button class="eyebrow" data-filter={slugify(t)}>{t}</button></li>)}
     </ul>
   )}
-  <div class="masonry">
+  <div class={items.length < 6 ? "masonry few" : "masonry"}>
     {items.map((p) => (
       <a class="card" href={u(`/portfolio/${p.id}/`)} data-tags={p.data.tags.map(slugify).join(' ')}>
         {p.data.thumb && <img src={u(p.data.thumb)} alt="" loading="lazy" decoding="async" />}
@@ -49,6 +49,9 @@ const slugify = (t: string) => t.toLowerCase().replace(/\W+/g, '-');
   .filters button.active, .filters button:hover { color: #999; }
   .masonry { columns: 6 170px; column-gap: 36px; padding: 0 36px; }
   .card { display: block; break-inside: avoid; margin-bottom: 48px; }
+  /* Sections with fewer projects than a full row: same card width as the grid, but centred. */
+  .masonry.few { columns: auto; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; column-gap: 36px; }
+  .masonry.few .card { flex: 0 1 calc((100% - 5 * 36px) / 6); min-width: 170px; }
   .card[hidden] { display: none; }
   .card img { width: 100%; transition: opacity .25s, transform .4s; }
   .card:hover img { opacity: .82; }
@@ -56,6 +59,8 @@ const slugify = (t: string) => t.toLowerCase().replace(/\W+/g, '-');
   @media (max-width: 700px) {
     .projects { padding-top: 70px; }
     .masonry { columns: 2; column-gap: 18px; padding: 0 20px; }
+    .masonry.few { column-gap: 18px; }
+    .masonry.few .card { flex-basis: calc((100% - 18px) / 2); min-width: 0; }
     .card { margin-bottom: 26px; }
     .filters { padding: 0 12px; margin: 24px auto 34px; }
   }
