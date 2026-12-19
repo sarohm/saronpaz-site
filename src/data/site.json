@@ -85,7 +85,7 @@
     },
     {
       "id": "introspection",
-      "title": "Extrospection"
+      "title": "Introspection"
     },
     {
       "id": "explorations",
@@ -269,7 +269,7 @@
       ]
     },
     {
-      "title": "Extrospection",
+      "title": "Introspection",
       "items": [
         "kids-ai-era",
         "two-works-one-thought"
