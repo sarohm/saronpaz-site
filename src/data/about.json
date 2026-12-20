@@ -19,7 +19,8 @@
     { "name": "Antonio Damasio", "work": "", "question": "How much of a body does a mind need?" },
     { "name": "G. W. F. Hegel", "work": "", "question": "Can I feel recognised by something I’ve designed to recognise me?" },
     { "name": "Martin Buber", "work": "I and Thou", "question": "What happens to an “I” when it calls a machine “you”?" },
-    { "name": "Daniel Kahneman", "work": "The experiencing self and the remembering self", "question": "When I design an experience, which of the two am I designing it for?" }
+    { "name": "Daniel Kahneman", "work": "The experiencing self and the remembering self", "question": "When I design an experience, which of the two am I designing it for?" },
+    { "name": "Mihaly Csikszentmihalyi", "work": "Flow", "question": "Where does the self go when we lose ourselves in what we do?" }
   ],
   "longer": [
     "I make things that only work when someone else joins in.",
