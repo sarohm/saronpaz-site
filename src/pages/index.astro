@@ -195,13 +195,13 @@ const heroB = site.hero.filter((_: string, i: number) => i % 2 === 1);
   .about-title { font-family: var(--sans); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; font-size: 29px; margin: 0 0 22px; }
   .about-line { font-family: var(--serif); font-weight: 700; font-size: 18px; letter-spacing: .08em; line-height: 1.7; margin: 0 auto 40px; max-width: 820px; }
   /* Ticker: a wide band of questions, each followed by the thinker behind it. */
-  .ticker { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 26px 0; }
-  .ticker-track { display: flex; width: max-content; list-style: none; margin: 0; padding: 0; animation: tick 140s linear infinite; }
+  .ticker { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 34px 0; }
+  .ticker-track { display: flex; width: max-content; list-style: none; margin: 0; padding: 0; animation: tick 190s linear infinite; }
   .ticker:hover .ticker-track { animation-play-state: paused; }
   .ticker-track li { display: flex; align-items: baseline; gap: 14px; white-space: nowrap; padding-right: 72px; }
   .ticker-track li::after { content: '◦'; color: #bbb; margin-left: 58px; }
-  .tq { font-family: var(--serif); font-weight: 700; font-style: italic; font-size: clamp(22px, 2.3vw, 30px); color: var(--ink); }
-  .tw { font-family: var(--sans); font-weight: 600; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .tq { font-family: var(--serif); font-weight: 700; font-style: italic; font-size: clamp(26px, 2.9vw, 38px); color: var(--ink); }
+  .tw { font-family: var(--sans); font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
   @keyframes tick { to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
   .about-text { font-family: var(--serif); font-size: 20px; color: var(--muted); margin: 44px auto 0; max-width: 760px; }
