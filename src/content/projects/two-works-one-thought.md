@@ -81,3 +81,24 @@ Recently I had the wild idea of building a three-dimensional version of the work
 Years passed between the two works (and since Narcissus sank into his deep stare), and still we love to look at ourselves. Technology has always been an opportunity to examine our humanity, the beginning of questions about creation, morality, relationships, society, history and utopia. Now these questions are at our doorstep every day, in every conversation with AI and in every trigger that moves us, or makes it behave in a predictable or an unpredictable way. Soon it will be able to look us in the eyes (physically), and perhaps have the awareness to ask questions on its own initiative. In the meantime we have time to take stock of ourselves and of the future that is watching us and, for now, mostly listening.
 
 [Read the original post in Hebrew](https://www.facebook.com/saron.paz/posts/pfbid04msSMkv7RomWjBxgUQzJjfX7gmyNnwwqnxP85Mz2EyEDuA8BtTgJ9ZnTaiVfPGa9l)
+
+### #5 Show&Tell and ActionPainter
+
+<div class="side">
+<a href="/portfolio/showtell/"><img src="/images/showtell/thumb.webp" alt="Show&Tell" /></a>
+<a href="/portfolio/actionpainter/"><img src="/images/actionpainter/thumb.webp" alt="ActionPainter" /></a>
+</div>
+
+The first work that, honestly, put us on the map ([ForReal Team](/portfolio/forreal/)) was [Show&Tell](/portfolio/showtell/), a glove that translates sign language into text. The idea was not an aid for the hard of hearing, but rather a question, from the world of limitations to the world of possibilities, and an attempt to bring our interaction with the phone closer to the language of human expression: bodily and expressive. It was the first decade of smart devices, and scrolling was taking its first steps on our fingertips, but even then a gut feeling was seeping in that these screens might become a social, creative and cultural limitation. We got to present the results at a Google developers conference, in the early days of Android, and from there even at the Zeitgeist conference in London, alongside the world's movers and shakers.
+
+Memories from the days when Android was in diapers: [video](https://www.youtube.com/watch?v=wiPN-MiKjqE), [video](https://www.youtube.com/watch?v=xtUnXWGZED4)
+
+Not long after, we tried our luck at cracking the liminal physical-digital space, in another collaboration with Google and the Fresh Paint art fair, and developed [ActionPainter](/portfolio/actionpainter/): another (desperate) attempt to get people out of their screens and use the phone as a dripping paintbrush and an excited means of creative expression.
+
+A few records of waving, full of passion and intention: [1](https://www.youtube.com/watch?v=L3tiKLB0OBg), [2](https://www.youtube.com/watch?v=6D4hkYkhkUY), [3](https://www.youtube.com/watch?v=_HV-aATlI6I), [4](https://www.youtube.com/watch?v=Fast__uI5pk)
+
+Like the name of the collective, ForReal Team, we are still trying to bridge the gaps between the worlds and to look for formulas that let us, human beings, keep the magic and beauty of our primal human wiring (sensory, expressive, responsive) in a digital world that is poor in senses and narrow in possibilities. Maybe now, while we are in a moratorium, a moment before intelligence takes on form and body and the ability to act and make decisions in the physical world, to sense us in new ways and come into contact with us, is a good time to get out of the screen and ask questions about the senses, the connections and the multiple intelligences scattered through our bodies.
+
+The neuroscientist Antonio Damasio suggests that human consciousness is not a product of the brain alone, but emerges from the interplay between brain and body, and from the body's sensing of its own existence. And little me, in the meantime, is starting to play a bit with these questions on the move. Anyone who wants to join the journey is welcome to message me privately ([RetreaTech](https://retreatech.com/)).
+
+[Read the original post in Hebrew](https://www.facebook.com/saron.paz/posts/pfbid0hE5DrnsDyChEKX9LgsQfqVdsHr9SHKcSgb1UPubNUvpsjexxNprn3SZjz1LLws1Xl)
