@@ -7,7 +7,7 @@ category: "Education"
 experiences: ["Learning X", "Tech X", "Social X", "Creative X"]
 tags: ["Learning X", "Tech X", "Social X", "Creative X"]
 client: "monday.com Foundation"
-year: "2024–2026"
+year: "2023–2026"
 thumb: "/images/techschool/thumb.webp"
 header: "/images/techschool/header.webp"
 videos: []
@@ -15,7 +15,7 @@ gallery: []
 ---
 [TechSchool](https://il.techschool.org/) is the monday.com Foundation's technology education program. It brings startup energy into public school classrooms through hands-on making: students go through the full design cycle, build prototypes and pitch their products as if they were founders. It began with a pilot at the science high school in Ofakim, in the south of Israel. Today, in Israel, it runs in middle schools (grades 7 to 9) in more than a hundred schools in over fifty towns, from Kiryat Shmona to Dimona, and [abroad](https://techschool.org/) in New York City (85 schools, about 3,000 students) and London.
 
-I worked on turning the pilot into a program that can grow. That meant taking the lessons of the first year and building the structure around them: a three-year path, teacher training so that every school can lead the program on its own, graduates mentoring the students who join after them, a shared community for teachers and students, and makeathons that bring several schools together for a day of building.
+I have been a consultant to the project since it was founded. Much of my work went into turning the pilot into a program that can grow: taking the lessons of the first year and building the structure around them: a three-year path, teacher training so that every school can lead the program on its own, graduates mentoring the students who join after them, a shared community for teachers and students, and makeathons that bring several schools together for a day of building.
 
 ![TechSchool Makeathon](/images/techschool/001.webp)
 
