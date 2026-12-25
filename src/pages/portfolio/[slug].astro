@@ -101,6 +101,10 @@ const short = (s: string, n: number) => s.length <= n ? s : s.slice(0, s.lastInd
   .body :global(iframe.ig.side) { width: 40%; max-width: 300px; height: 540px; margin: 6px 0 40px 64px; }
   .body :global(div.side) { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
   .body :global(.side img) { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; margin: 0; }
+  .body :global(.six) { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 24px; }
+  .body :global(.six a) { border: 0; }
+  .body :global(.six img) { width: 100%; aspect-ratio: 1; object-fit: cover; margin: 0; }
+  .body :global(.six a:hover img) { opacity: .85; }
   .body::after { content: ''; display: block; clear: both; }
   @media (max-width: 700px) { .body :global(.side), .body :global(iframe.ig.side) { float: none; width: 100%; max-width: 420px; margin: 6px 0 18px; } }
   .subtitle { font-family: var(--serif); font-style: italic; font-size: 20px; margin: -10px 0 18px; }
