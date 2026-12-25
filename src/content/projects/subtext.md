@@ -10,7 +10,7 @@ year: "2026"
 thumb: "/images/subtext/thumb.webp"
 header: "/images/subtext/drawing.webp"
 headerPosition: "center 8%"
-videos: ["-EU3B55zuYs", "file:/images/subtext/amsterdam.mp4"]
+videos: ["file:/images/subtext/uppsala.mp4", "file:/images/subtext/amsterdam.mp4"]
 gallery: []
 ---
 SubText turns light into a public language. A light on a street-light pole sends text as Morse-code flashes. Any phone with a camera can find the light, learn its timing and translate the flashes into readable text, with no network connection.
@@ -33,7 +33,7 @@ SubText turns light into a public language. A light on a street-light pole sends
 
 *A penumbra is a message you can see but cannot yet read.*
 
-In December 2026 SubText became a proposal for a city, developed with Zvika Markfeld as [ForReal Team](/portfolio/forreal/) and submitted to two light festivals: Amsterdam Light Festival, Edition 16, and Allt ljus på Uppsala 2027.
+SubText is also a proposal for a whole street, developed with Zvika Markfeld as [ForReal Team](/portfolio/forreal/).
 
 ![SubText in Uppsala, a visualization](/images/subtext/uppsala.webp)
 
@@ -56,17 +56,17 @@ Nobody joins the words into a sentence. If there is one, it is assembled only in
 
 ![SubText on an Amsterdam canal, a visualization](/images/subtext/amsterdam.webp)
 
-**Uppsala.** The festival's theme is time, and Morse is a code made of time. A dot and a dash differ only in how long the light stays on. Look away and the word is gone. An obsolete code on an old lantern, in a city whose university turns 550 in 2027, is a small argument about what knowledge survives and why.
+**Uppsala.** Morse is a code made of time. A dot and a dash differ only in how long the light stays on. Look away and the word is gone. An obsolete code on an old lantern, in a city whose university was founded in 1477, is a small argument about what knowledge survives and why.
 
 ### Borrowing a lantern
 
-Nothing is added to the street: no new object, no plinth, no pole. Custom LED panels clamp around the lantern from the outside, so it keeps its silhouette, and the electronics sit in a box on the post, at eye level, with a QR code. The lantern is never opened and nothing is drilled. When the festival ends, the lanterns are handed back unchanged.
+Nothing is added to the street: no new object, no plinth, no pole. Custom LED panels clamp around the lantern from the outside, so it keeps its silhouette, and the electronics sit in a box on the post, at eye level, with a QR code. The lantern is never opened and nothing is drilled. When the work ends, the lanterns are handed back unchanged.
 
-[![Technical sketch of the lantern add-on](/images/subtext/technical-sketch.webp)](/images/subtext/technical-sketch.webp)
+[![Technical sketch of the lantern add-on](/images/subtext/lantern-sketch.webp)](/images/subtext/lantern-sketch.webp)
 
 ### Where it stands
 
-The phone reader and the Morse transmitter are built and open source, in Hebrew and English, and the decoder passes every simulated camera test. A web console that gives each of the ten lanterns its word is running. The lantern firmware is written but has not yet run on its board, and the LED panels are still to be built. [Try the reader](https://sarohm.github.io/SubText/).
+There is a working prototype: a light that sends text in Morse, and a phone page that reads it, in Hebrew and English, both open source. A web console gives each of the ten lanterns its word. The LED panels for the street lanterns are the next step. [Try the reader](https://sarohm.github.io/SubText/).
 
 ### Where it could go
 
