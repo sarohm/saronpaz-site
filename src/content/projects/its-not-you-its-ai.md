@@ -20,7 +20,8 @@ Both voices are synthetic.<br />The relationship is real.
 
 Short episodes, about five minutes each, made from my conversations with an AI. They are edited and partly imagined. In the first two, both voices are generated; in the third I recorded my own. Each one starts with a question I can't settle on my own.
 
-[Listen on Spotify →](https://open.spotify.com/show/5m0ENjq25UtzfGFyEO0QaO)
+[Listen on Spotify →](https://open.spotify.com/show/5m0ENjq25UtzfGFyEO0QaO)<br />
+[Listen on Apple Podcasts →](https://podcasts.apple.com/podcast/its-not-you-its-ai/id6852420551)
 
 ### #1 A Mind of Its Own
 
