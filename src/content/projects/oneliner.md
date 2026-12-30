@@ -56,7 +56,7 @@ Press a drawing to play its time-lapse. The captions are the person's first sent
 
 ### How the machine learned to draw
 
-The work was developed in one intense loop with Claude Code as a coding partner: I drew, reacted, and named what felt wrong, and the machine was rebuilt in response, often within the hour. Over nine sessions and fourteen versions it went from mirroring my strokes to a partner that reads the drawing and my words.
+The work was developed in one intense loop with Claude Code as a coding partner: I drew, reacted, and named what felt wrong, and the machine was rebuilt in response, often within the hour. Fourteen versions in one evening, nine sessions in all: it went from mirroring my strokes to a partner that reads the drawing and my words.
 
 - **The instrument.** Five simple, deterministic temperaments (echo, continue, answer, insist, hesitant), so every session can be replayed exactly from its log.
 - **“It's just mirroring my strokes.”** A new temperament, SENSE, imagines what the drawing could become, a vase, a vehicle, the sea, a room, and adds towards it. Each session then exposed a new repeated pattern (faces, landscapes, bowls, the moon), and each got its own fix.
